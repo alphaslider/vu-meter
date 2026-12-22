@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VU Meter</title>
+  <link rel="stylesheet" href="./css/vu-meter.css" />
+</head>
+<body>
+  <canvas id="vumeter" width="320" height="140"></canvas>
+  <div class="row">
+    <button id="loadButton" type="button">Load File</button>
+    <button id="toggleButton" type="button" disabled>Play</button>
+    <span id="volumeDisplay">0.0 dB</span>
+  </div>
+  <input id="fileInput" type="file" accept="audio/*" hidden />
+  <script type="module" src="./js/vu-meter.js"></script>
+</body>
+</html>
