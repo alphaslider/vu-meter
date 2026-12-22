@@ -1,0 +1,7 @@
+{
+  "columns": 8,
+  "gap": 8,
+  "fftSize": 1024,
+  "decay": 0.88,
+  "gainScale": 2.5
+}
